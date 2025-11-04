@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glendale Moves Embed</title>
+  <script src="https://kittelsonengagement.com/ccm/embed/spp-block-embed.js"></script>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+    .wrap {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <spp-block-embed c-id="508" embed-id="130418264e5fae17f792"></spp-block-embed>
+    <noscript>Please enable JavaScript to view this content.</noscript>
+  </div>
+</body>
+</html>
